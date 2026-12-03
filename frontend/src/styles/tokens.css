@@ -1,0 +1,81 @@
+:root {
+  --color-bg: #f1f5f9;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-soft: #eff6ff;
+
+  --color-danger: #b91c1c;
+  --color-danger-bg: #fef2f2;
+  --color-danger-border: #fca5a5;
+  --color-danger-chip-bg: rgba(185, 28, 28, 0.08);
+
+  --color-warning: #b45309;
+  --color-warning-bg: #fffbeb;
+  --color-warning-border: #fcd34d;
+
+  --color-safe: #0f766e;
+  --color-safe-bg: #f0fdfa;
+  --color-safe-border: #5eead4;
+
+  --color-code-bg: rgba(15, 23, 42, 0.06);
+  --color-skeleton-base: #e2e8f0;
+  --color-skeleton-highlight: #f1f5f9;
+
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.07), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --max-width: 1120px;
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #0b1120;
+  --color-surface: #111827;
+  --color-surface-muted: #1e293b;
+  --color-border: #334155;
+  --color-border-strong: #475569;
+  --color-text: #f1f5f9;
+  --color-text-muted: #94a3b8;
+
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-primary-soft: rgba(59, 130, 246, 0.16);
+
+  --color-danger: #fca5a5;
+  --color-danger-bg: rgba(185, 28, 28, 0.18);
+  --color-danger-border: rgba(248, 113, 113, 0.45);
+  --color-danger-chip-bg: rgba(248, 113, 113, 0.14);
+
+  --color-warning: #fcd34d;
+  --color-warning-bg: rgba(180, 83, 9, 0.2);
+  --color-warning-border: rgba(251, 191, 36, 0.45);
+
+  --color-safe: #5eead4;
+  --color-safe-bg: rgba(15, 118, 110, 0.2);
+  --color-safe-border: rgba(45, 212, 191, 0.45);
+
+  --color-code-bg: rgba(148, 163, 184, 0.14);
+  --color-skeleton-base: #1e293b;
+  --color-skeleton-highlight: #334155;
+
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.35), 0 1px 2px rgba(0, 0, 0, 0.25);
+}
